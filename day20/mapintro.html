@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to javascript Map</title>
+</head>
+<body>
+    <script>
+        function demonstratemaps(){
+            const mymap = new Map()
+            mymap.set("name","Ram")
+            mymap.set(10,"Number key")
+            mymap.set(Number,20)
+            mymap.set(Boolean,true)
+
+            document.getElementById('getName').innerHTML = 'Name is : ' + mymap.get('name')
+            document.getElementById('getNumber').innerHTML = 'number key 10 : ' + mymap.get(10)
+            document.getElementById('age').innerHTML = 'age is : ' + mymap.get(Number)
+
+            document.getElementById('hasKey').innerHTML = 'Has a key 10 : ' + mymap.has(10)
+
+            mymap.delete("name")
+            document.getElementById('afterdelete').innerHTML = 'After delete the name : ' + mymap.has('name')
+            
+            mymap.clear()
+            document.getElementById('afterclear').innerHTML = 'After clearing the map size : ' + mymap.size
+
+        }
+    </script>
+    <h1>Map Operations</h1>
+    <button onclick="demonstratemaps()">Map operations</button>
+    <div id="getName"></div>
+    <div id="getNumber"></div>
+    <div id="age"></div>
+    <div id="hasKey"></div>
+    <div id="afterdelete"></div>
+    <div id="afterclear"></div>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee</title>
+</head>
+<body>
+    <script>
+        let Employee = {
+            name : "Amar jiji",
+            empid : 102,
+            salary : 20000,
+            designation : "developer",
+
+            details:function(){
+                console.log("Name : "+this.name+
+                    "\nEmployee ID: "+this.empid+
+                    "\nSalary : "+this.salary+
+                    "\nDesignation : "+this.designation
+                )
+            },
+            totalsalary:function(){
+                console.log("Salary increment : 20000")
+                console.log("Total salary : "+(Employee.salary = Employee.salary+20000))
+            }
+        }
+        Employee.details()
+        Employee.totalsalary()
+        Employee.details()
+        delete Employee.designation
+        Employee.details()
+    </script>
+</body>
+</html>

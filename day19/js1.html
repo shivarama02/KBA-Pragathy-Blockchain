@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Palindrome :</p>
+    <script>
+        let n1 = 1221
+        temp1 = n1
+        pali = 0
+        while(n1 > 0){
+            let rem = n1 % 10
+            pali = (pali*10)+rem
+            n1 = Math.floor(n1/10)
+        }
+        if(pali==temp1){
+            document.write(temp1+" is a palindrome number")
+        }
+        else{
+            document.write(temp1+" is not a palindrome number")
+        }
+    </script>
+    <p>1<sup>st</sup> 10 even numbers using while loop :</p>
+    <script>
+        let i = 0
+        while(i<10){
+            document.write(i+", ")
+            i+=2;
+        }
+        </script>
+    <p>1<sup>st</sup> 10 odd numbers using while loop :</p>
+    <script>
+        let j = 1
+        while(j<10){
+            document.write(j+", ")
+            j+=2;
+        }
+    </script>
+    <p>1<sup>st</sup> 10 even numbers using do-while loop :</p>
+    <script>
+        let i1 = 0
+        do{
+            document.write(i1+", ")
+            i1+=2;
+        }
+        while(i1<10)
+    </script>
+    <p>1<sup>st</sup> 10 even numbers using do-while loop :</p>
+    <script>
+        let j1 = 1
+        do{
+            document.write(j1+", ")
+            j1+=2;
+        }
+        while(j1<10)
+    </script>
+</body>
+</html>

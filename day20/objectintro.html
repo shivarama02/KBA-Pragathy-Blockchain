@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inroduction to javascript object</title>
+</head>
+<body>
+    <script>
+        let person ={
+            name : "anu",
+            age : 22,
+            place : "Trivandrum",
+            greet:function(){
+                console.log("Hello, my name is "+this.name + ", and i'm from "+ this.place )
+            }
+        }
+        console.log("Name is "+person.name)
+        console.log("Age is "+person.age)
+        console.log("place is "+person.place)
+        person.greet()
+    </script>
+</body>
+</html>
