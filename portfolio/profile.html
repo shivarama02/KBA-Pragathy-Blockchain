@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profile | Shivarama</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-stone-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col">
+    <header class="border-b border-slate-200 bg-white">
+        <nav class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-5">
+            <a href="index.html" class="text-lg font-bold text-slate-900">Shivarama</a>
+            <div class="flex flex-wrap gap-5 text-sm"><a href="index.html"
+                    class="text-slate-600 hover:text-emerald-800">Home</a><a href="about.html"
+                    class="text-slate-600 hover:text-emerald-800">About</a><a href="projects.html"
+                    class="text-slate-600 hover:text-emerald-800">Projects</a><a href="achievements.html"
+                    class="text-slate-600 hover:text-emerald-800">Achievements</a><a href="profile.html"
+                    class="font-semibold text-emerald-800 underline underline-offset-8">Profile</a><a
+                    href="contact.html" class="text-slate-600 hover:text-emerald-800">Contact</a></div>
+        </nav>
+    </header>
+    <main class="mx-auto w-full max-w-7xl flex-1 px-6 py-14">
+        <section class="grid items-center gap-10 md:grid-cols-5">
+            <div class="md:col-span-2">
+                <img src="shivarama.png" alt="profile picture" class="aspect-[4/5] w-full rounded-3xl object-cover object-top">
+            </div>
+            <div class="md:col-span-3">
+                <h1 class="mt-3 text-4xl font-extrabold leading-tight text-slate-900 sm:text-6xl">SHIVARAMA</h1> 
+                <p class="font-medium text-emerald-800">Full-stack developer, MCA graduate</p>
+                <p class="mt-6 max-w-xl text-lg text-slate-600">MCA graduate and full-stack developer, Kasaragod, Kerala</p>
+            </div>
+        </section>
+        <div class="mt-12 grid gap-6 md:grid-cols-2">
+            <section class="rounded-xl border border-slate-200 bg-white p-6">
+                <h2 class="text-xl font-bold text-slate-900">Technical skills</h2>
+                <dl class="mt-4 space-y-3 text-slate-600">
+                    <div>
+                        <dt class="font-semibold text-slate-900">Languages</dt>
+                        <dd>Python, JavaScript, HTML, CSS, SQL (MySQL, SQLite), Dart</dd>
+                    </div>
+                    <div>
+                        <dt class="font-semibold text-slate-900">Web and mobile</dt>
+                        <dd>Django, Django REST Framework, React.js, Flutter, Tailwind CSS, Bootstrap</dd>
+                    </div>
+                    <div>
+                        <dt class="font-semibold text-slate-900">AI tools</dt>
+                        <dd>Cursor, Claude, Codex, Antigravity, Prompt Engineering</dd>
+                    </div>
+                    <div>
+                        <dt class="font-semibold text-slate-900">Tools</dt>
+                        <dd>Git, GitHub, VS Code, PyCharm, Postman, Canva, Excel</dd>
+                    </div>
+                </dl>
+            </section>
+            <section class="rounded-xl border border-slate-200 bg-white p-6">
+                <h2 class="text-xl font-bold text-slate-900">Experience</h2>
+                <p class="mt-4 font-semibold text-slate-900">Python Full Stack Developer Intern</p>
+                <p class="text-sm text-slate-500">Inmakes Infotech Pvt. Ltd., Mar 2023 to Jun 2023</p>
+                <ul class="mt-3 list-disc space-y-2 pl-5 text-slate-600">
+                    <li>Built web applications with Django, Python, HTML, CSS, JavaScript and MySQL.</li>
+                    <li>Implemented authentication, CRUD operations and responsive interfaces.</li>
+                    <li>Worked with Django REST principles, Git and database optimisation.</li>
+                </ul>
+            </section>
+            <section class="rounded-xl border border-slate-200 bg-white p-6 md:col-span-2">
+                <h2 class="text-xl font-bold text-slate-900">Education</h2>
+                <div class="mt-4 grid gap-5 text-slate-600 sm:grid-cols-2">
+                    <p><span class="block font-semibold text-slate-900">Master of Computer Applications,
+                            2026</span>College of Engineering Trivandrum (KTU), CGPA 8.01</p>
+                    <p><span class="block font-semibold text-slate-900">B.Sc. Physics, 2023</span>St Pius X College,
+                        Rajapuram (Kannur University), 64.3%</p>
+                    <p><span class="block font-semibold text-slate-900">Class XII, 2020</span>H H S I B Swamiji's Higher
+                        Secondary School, Edneer, 63.25%</p>
+                    <p><span class="block font-semibold text-slate-900">Class X (State), 2018</span>Govt Vocational
+                        Higher Secondary School, Mulleria, Kasaragod, 81%</p>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="border-t border-slate-200 bg-white py-6 text-center text-sm text-slate-500">&copy; 2026 Shivarama.
+        Built with HTML and Tailwind CSS.</footer>
+</body>
+
+</html>
