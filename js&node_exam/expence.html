@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expence Tracker</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="flex justify-center">
+    <div class="w-[600px] mt-[200px] flex flex-col items-center border h-[400px]">
+        <input type="text" id="description" placeholder="Add Description" class="p-4 m-2 border rounded-xl overflow-hidden">
+
+        <input type="text" id="amount" placeholder="Add Amount" class="p-4 m-2 border rounded-xl overflow-hidden">
+
+        <button id="addbtn" class="p-4 m-2 border rounded-xl bg-blue-500">Add Expense</button>
+
+        <h2>Expense List</h2>
+
+        <table class="border">
+            <thead>
+                <th>Description</th>
+                <th>Expense</th>
+                <th>Action</th>
+            </thead>
+            <tbody id="expensetable">
+
+            </tbody>
+        </table>
+        <h2 id="totalExpenses">Total Expenses: </h2>
+    </div>
+    <script>
+        let expenses = []
+        let Index = -1
+
+        let description = document.getElementById("description")
+        let amount = document.getElementById("amount")
+        let addbtn = document.getElementById("addbtn")
+        let expensetable = document.getElementById("expensetable")
+        let total = document.getElementById("totalExpenses")
+
+        function displayexpense() {
+            expensetable.textContent = ""
+            let sum = 0
+
+            expenses.forEach(function (expense, index) {
+                let tr = document.createElement("tr")
+                let td1 = document.createElement("td")
+                let td2 = document.createElement("td")
+                let td3 = document.createElement("td")
+                let updatebtn = document.createElement("button")
+                let deletebtn = document.createElement("button")
+
+                td1.textContent = expense.description
+                td2.textContent = expense.amount
+
+                updatebtn.textContent = "Update"
+                updatebtn.addEventListener("click", function () {
+                    updateExpense(index)
+                })
+
+                deletebtn.textContent = "Delete"
+                deletebtn.addEventListener("click", function () {
+                    deleteExpense(index)
+                })
+
+                td3.appendChild(updatebtn)
+                td3.appendChild(deletebtn)
+
+                tr.appendChild(td1)
+                tr.appendChild(td2)
+                tr.appendChild(td3)
+
+                expensetable.appendChild(tr)
+
+                sum += expense.amount
+            })
+
+            total.textContent = "Total Expenses: " + sum
+        }
+
+        function addExpense() {
+            let Description = description.value
+            let Amount = Number(amount.value)
+
+            if (Description.trim() === "" || !Number.isFinite(Amount) || Amount <= 0) {
+                alert("Please enter a description and a valid amount")
+                return
+            }
+
+            if (Index === -1) {
+                expenses.push({
+                    description: Description,
+                    amount: Amount
+                })
+            } else {
+                expenses[Index].description = Description
+                expenses[Index].amount = Amount
+                Index = -1
+                addbtn.textContent = "Add Expense"
+            }
+
+            description.value = ""
+            amount.value = ""
+            displayexpense()
+        }
+
+        function updateExpense(index) {
+            description.value = expenses[index].description
+            amount.value = expenses[index].amount
+            Index = index
+            addbtn.textContent = "Update Expense"
+        }
+
+        function deleteExpense(index) {
+            expenses.splice(index, 1)
+            if (Index === index) {
+                Index = -1
+                description.value = ""
+                amount.value = ""
+                addbtn.textContent = "Add Expense"
+            } else if (Index > index) {
+                Index--
+            }
+            displayexpense()
+        }
+
+        addbtn.addEventListener("click", addExpense)
+        displayexpense()
+    </script>
+</body>
+</html>
