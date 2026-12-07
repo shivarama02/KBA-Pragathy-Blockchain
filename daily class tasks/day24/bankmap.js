@@ -3,7 +3,7 @@
 const bankaccount = new Map()
 
 bankaccount.set("Amar jiji",94800)
-bankaccount.set("Krishna",87500)
+bankaccount.set("Krishna",187500)
 bankaccount.set("Arya",63200)
 bankaccount.set("Agney",51000)
 bankaccount.set("Shiva",42000)

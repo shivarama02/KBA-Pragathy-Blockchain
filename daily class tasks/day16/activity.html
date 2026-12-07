@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>100 Activity</h1>
+
+    <h3>Q1:</h3>
+    <script>
+        let name = "Shivarama";
+        let age = 22;
+        let place = "Kerala";
+
+        document.write("Name: " + name + "<br>");
+        document.write("Age: " + age + "<br>");
+        document.write("Place: " + place);
+    </script>
+
+    <h3>Q2:</h3>
+    <script>
+        for (let i = 1; i <= 10; i++) {
+            document.write("5 x " + i + " = " + (5 * i) + "<br>");
+        }
+    </script>
+
+    <h3>Q3:</h3>
+    <script>
+        document.write("Name: Shivarama<br>");
+        document.write("Course: Software Engineering<br>");
+        document.write("College: ABC College<br>");
+        document.write("Year of Study: 2026<br>");
+    </script>
+
+    <h3>Q4:</h3>
+    <script>
+        let a = 10;
+        let b = 20;
+
+        console.log("Sum: " + (a + b));
+        document.write("Sum: " + (a + b));
+        
+    </script>
+
+    <h3>Q5:</h3>
+    <script>
+        let studentName = "Shivarama";
+        let studentAge = 22;
+        let city = "Kerala";
+
+        console.log("Name: " + studentName);
+        console.log("Age: " + studentAge);
+        console.log("City: " + city);
+
+        document.write("Name: " + studentName);
+        document.write("<br>Age: " + studentAge);
+        document.write("<br>City: " + city);
+    </script>
+
+    <h3>Q6:</h3>
+    <h1 id="heading">Welcome</h1>
+    <script>
+        document.getElementById("heading").innerHTML = "Welcome to JavaScript";
+    </script>
+
+    <h3>Q7:</h3>
+    <p id="result"></p>
+    <script>
+        let sum = 25 + 35;
+
+        document.getElementById("result").innerHTML = sum;
+    </script>
+
+    <h3>Q8:</h3>
+    <p id="first"></p>
+    <p id="second"></p>
+    <script>
+        document.getElementById("first").innerHTML = "Welcome to JavaScript";
+        document.getElementById("second").innerHTML = "JavaScript is easy to learn";
+    </script>
+
+    <h3>Q9:</h3>
+    <h2 id="title">Hello World</h2>
+    <button onclick="changeText()">Click Me</button>
+    <script>
+        function changeText() {
+            document.getElementById("title").innerHTML = "JavaScript is Interesting!";
+        }
+    </script>
+
+    <h3>Q10:</h3>
+    <p id="language"></p>
+    <script>
+        document.getElementById("language").innerHTML = "My favourite programming language is Python";
+    </script>
+
+    <h3>Q11:</h3>
+    <script>
+        let num1 = 20;
+        let num2 = 30;
+
+        console.log("Sum: " + (num1 + num2));
+        console.log("Difference: " + (num1 - num2));
+        console.log("Product: " + (num1 * num2));
+        console.log("Quotient: " + (num1 / num2));
+
+        document.write("Sum: " + (num1 + num2));
+        document.write("<br>Difference: " + (num1 - num2));
+        document.write("<br>Product: " + (num1 * num2));
+        document.write("<br>Quotient: " + (num1 / num2));
+    </script>
+
+    <h3>Q12:</h3>
+    <div id="intro"></div>
+    <script>
+        document.getElementById("intro").innerHTML = "<h2>Shivarama</h2><p>I am learning Blockchain and mernstack.</p>";
+    </script>
+
+    <h3>Q13:</h3>
+    <p id="square"></p>
+    <script>
+        let number = 5;
+
+        document.getElementById("square").innerHTML = "Square: " + (number * number);
+    </script>
+
+    <h3>Q14:</h3>
+    <h2 id="firstHeading"></h2>
+    <h2 id="secondHeading"></h2>
+    <h2 id="thirdHeading"></h2>
+    <script>
+        document.getElementById("firstHeading").innerHTML = "Welcome to JavaScript";
+        document.getElementById("secondHeading").innerHTML = "Learn Programming";
+        document.getElementById("thirdHeading").innerHTML = "Happy Coding";
+    </script>
+
+    <h3>Q15:</h3>
+    <p id="total"></p>
+    <script>
+        let x = 10;
+        let y = 20;
+        let z = 30;
+
+        console.log("X: " + x);
+        console.log("Y: " + y);
+        console.log("Z: " + z);
+
+        document.getElementById("total").innerHTML = "Sum: " + (x + y + z);
+    </script>
+
+    <h3>Q16:</h3>
+    <script>
+        let p = document.createElement("p");
+        p.innerHTML = "Welcome to DOM Manipulation";
+        document.body.appendChild(p);
+    </script>
+
+    <h3>Q17:</h3>
+    <script>
+        let h1 = document.createElement("h1");
+        h1.innerHTML = "My First JavaScript Heading";
+        document.body.appendChild(h1);
+    </script>
+
+    <h3>Q18:</h3>
+    <script>
+        let ul = document.createElement("ul");
+
+        let li1 = document.createElement("li");
+        li1.innerHTML = "HTML";
+        ul.appendChild(li1);
+
+        let li2 = document.createElement("li");
+        li2.innerHTML = "CSS";
+        ul.appendChild(li2);
+
+        let li3 = document.createElement("li");
+        li3.innerHTML = "JavaScript";
+        ul.appendChild(li3);
+
+        document.body.appendChild(ul);
+
+    </script>
+
+    <h3>Q19:</h3>
+    <script>
+        let btn = document.createElement("button");
+        btn.innerHTML = "Click Me";
+        document.body.appendChild(btn);
+    </script>
+
+    <h3>Q20:</h3>
+    <script>
+        let p2 = document.createElement("p");
+        let table = "";
+
+        for (let i = 1; i <= 10; i++) {
+            table += "7 x " + i + " = " + (7 * i) + "<br>";
+        }
+
+        p2.innerHTML = table;
+        document.body.appendChild(p2);
+    </script>
+
+    <h3>Q21:</h3>
+    <script>
+        let div = document.createElement("div");
+
+        let heading1 = document.createElement("h2");
+        heading1.innerHTML = "Welcome";
+        div.appendChild(heading1);
+
+        let heading2 = document.createElement("h2");
+        heading2.innerHTML = "JavaScript DOM";
+        div.appendChild(heading2);
+
+        let para = document.createElement("p");
+        para.innerHTML = "This is a paragraph inside a dynamically created div.";
+        div.appendChild(para);
+
+        document.body.appendChild(div);
+
+    </script>
+    <h3>Q19:</h3>
+<script>
+    let students = ["Arun", "Rahul", "Akhil", "Vishnu", "Amal"];
+
+    for (let i = 0; i < students.length; i++) {
+        let p = document.createElement("p");
+        p.innerHTML = students[i];
+        document.body.appendChild(p);
+    }
+</script>
+
+<h3>Q20:</h3>
+<button onclick="createPara()">Create Paragraph</button>
+
+<script>
+    function createPara() {
+        let p = document.createElement("p");
+        p.innerHTML = "New Paragraph Created";
+        document.body.appendChild(p);
+    }
+</script>
+
+<h3>Q21:</h3>
+<script>
+    let table1 = document.createElement("table");
+    table1.border = "1";
+
+    let students1 = [
+        ["Student Name", "Marks"],
+        ["Arun", 85],
+        ["Rahul", 90]
+    ];
+
+    for (let i = 0; i < students1.length; i++) {
+        let tr = document.createElement("tr");
+
+        for (let j = 0; j < students1[i].length; j++) {
+            let td = document.createElement("td");
+            td.innerHTML = students1[i][j];
+            tr.appendChild(td);
+        }
+
+        table1.appendChild(tr);
+    }
+
+    document.body.appendChild(table1);
+    </script>
+
+    <h3>Q22:</h3>
+    <ul id="myList">
+        <li>HTML</li>
+        <li>CSS</li>
+    </ul>
+
+    <button onclick="addItem()">Add Item</button>
+
+    <script>
+        function addItem() {
+            let li = document.createElement("li");
+            li.innerHTML = "JavaScript";
+            document.getElementById("myList").appendChild(li);
+        }
+    </script>
+
+    <h3>Q23:</h3>
+    <script>
+        let num11 = 20;
+        let num22 = 10;
+
+        document.write(num11 > num22);
+    </script>
+
+    <h3>Q24:</h3>
+    <script>
+        let num = 100;
+
+        if (num == 100) {
+            document.write("Number is equal to 100");
+        } else {
+            document.write("Number is not equal to 100");
+        }
+    </script>
+
+    <h3>Q25:</h3>
+    <script>
+        let a1 = 10;
+        let b1 = 20;
+
+        document.write(a1 != b1);
+    </script>
+
+    <h3>Q26:</h3>
+    <script>
+        let a2 = 10;
+        let b2 = "10";
+
+        document.write("Using == : " + (a2 == b2) + "<br>");
+        document.write("Using === : " + (a2 === b2));
+    </script>
+
+    <h3>Q27:</h3>
+    <script>
+        let age1 = 20;
+
+        if (age1 >= 18) {
+            document.write("Person is eligible");
+        } else {
+            document.write("Person is not eligible");
+        }
+    </script>
+
+    <h3>Q28:</h3>
+    <script>
+        let mark1 = 35;
+
+        if (mark1 < 40) {
+            document.write("Failed");
+        } else {
+            document.write("Passed");
+        }
+    </script>
+
+    <h3>Q29:</h3>
+    <script>
+        let number1 = 75;
+
+        if (number1 >= 50 && number1 <= 100) {
+            document.write("Number is between 50 and 100");
+        } else {
+            document.write("Number is not between 50 and 100");
+        }
+    </script>
+
+    <h3>Q30:</h3>
+    <script>
+        let num13 = 10;
+        let num23 = 10;
+
+        if (num13 === num23) {
+            document.write("Both numbers are equal");
+        } else {
+            document.write("Both numbers are not equal");
+        }
+    </script>
+
+    <h3>Q31:</h3>
+    <script>
+        let temperature = 38;
+
+        if (temperature > 35) {
+            document.write("Temperature is greater than 35");
+        } else {
+            document.write("Temperature is not greater than 35");
+        }
+    </script>
+
+    <h3>Q32:</h3>
+    <script>
+        let x1 = 20;
+        let y1 = "20";
+
+        document.write(x1 !== y1);
+    </script>
+
+    <h3>Q33:</h3>
+    <script>
+        let mark = 95;
+
+        if (mark > 90) {
+            document.write("Student scored more than 90 marks");
+        } else {
+            document.write("Student did not score more than 90 marks");
+        }
+    </script>
+
+    <h3>Q34:</h3>
+    <script>
+        let n1 = 50;
+        let n2 = 30;
+        let n3 = 40;
+
+        if (n1 > n2 && n1 > n3) {
+            document.write("First number is greater than both numbers");
+        } else {
+            document.write("First number is not greater than both numbers");
+        }
+    </script>
+
+    <h3>Q35:</h3>
+    <script>
+        let year = 2026;
+
+        if (year == 2026) {
+            document.write("Year is 2026");
+        } else {
+            document.write("Year is not 2026");
+        }
+    </script>
+
+    <h3>Q36:</h3>
+    <script>
+        let salary = 25000;
+
+        if (salary >= 20000 && salary < 50000) {
+            document.write("Salary is between 20000 and 50000");
+        } else {
+            document.write("Salary is outside the given range");
+        }
+    </script>
+
+    <h3>Q37:</h3>
+    <script>
+        let a11 = 10;
+        let b11 = "10";
+        let c11 = 10;
+
+        console.log(a11 == b11);
+        console.log(a11 === b11);
+        console.log(a11 != b11);
+        console.log(a11 !== b11);
+        console.log(a11 === c11);
+
+        document.write(a11 == b11);
+        document.write(a11 === b11);
+        document.write(a11 != b11);
+        document.write(a11 !== b11);
+        document.write(a11 === c11);
+    </script>
+
+    <h3>Q38:</h3>
+    <script>
+        let q38Age = 20;
+        if (q38Age >= 18) {
+            document.write("Eligible to vote");
+        } else {
+            document.write("Not eligible to vote");
+        }
+    </script>
+
+    <h3>Q39:</h3>
+    <script>
+        let q39Mark = 85;
+        let q39SportsQuota = false;
+        if (q39Mark > 80 || q39SportsQuota) {
+            document.write("Eligible for admission");
+        } else {
+            document.write("Not eligible for admission");
+        }
+    </script>
+
+    <h3>Q40:</h3>
+    <script>
+        let q40Number = 35;
+        if (q40Number >= 10 && q40Number <= 50) {
+            document.write("Number is between 10 and 50");
+        } else {
+            document.write("Number is outside the range");
+        }
+    </script>
+
+    <h3>Q41:</h3>
+    <script>
+        let q41Age = 20;
+        let q41HasTicket = true;
+        if (q41HasTicket && q41Age >= 18) {
+            document.write("Eligible to enter the cinema hall");
+        } else {
+            document.write("Not eligible to enter the cinema hall");
+        }
+    </script>
+
+    <h3>Q42:</h3>
+    <script>
+        let q42Number = 120;
+        if (q42Number < 0 || q42Number > 100) {
+            document.write("Number is either negative or greater than 100");
+        } else {
+            document.write("Number does not meet the condition");
+        }
+    </script>
+
+    <h3>Q43:</h3>
+    <script>
+        let q43Username = "admin";
+        let q43Password = "1234";
+        if (q43Username === "admin" && q43Password === "1234") {
+            document.write("Login Successful");
+        } else {
+            document.write("Login Failed");
+        }
+    </script>
+
+    <h3>Q44:</h3>
+    <script>
+        let q44Number = 10;
+        if (!(q44Number === 0)) {
+            document.write("Number is NOT equal to 0");
+        } else {
+            document.write("Number is equal to 0");
+        }
+    </script>
+
+    <h3>Q45:</h3>
+    <script>
+        let q45Attendance = 80;
+        let q45FeePaid = true;
+        if (q45Attendance >= 75 && q45FeePaid) {
+            document.write("Student can attend the examination");
+        } else {
+            document.write("Student cannot attend the examination");
+        }
+    </script>
+
+    <h3>Q46:</h3>
+    <script>
+        let q46Age = 65;
+        let q46IsStudent = false;
+        if (q46Age >= 60 || q46IsStudent) {
+            document.write("Eligible for discount");
+        } else {
+            document.write("Not eligible for discount");
+        }
+    </script>
+
+    <h3>Q47:</h3>
+    <script>
+        let q47Number = 75;
+        if (q47Number > 0 && q47Number < 100 && q47Number !== 50) {
+            document.write("Valid number");
+        } else {
+            document.write("Invalid number");
+        }
+    </script>
+
+    <h3>Q48:</h3>
+    <script>
+        let q48Age = 25;
+        let q48PassedTest = true;
+        if (q48Age >= 18 && q48Age <= 60 && q48PassedTest) {
+            document.write("Eligible for driving licence");
+        } else {
+            document.write("Not eligible for driving licence");
+        }
+    </script>
+
+    <h3>Q49:</h3>
+    <script>
+        let q49Character = "e";
+        if (q49Character === "a" || q49Character === "e" || q49Character === "i" ||
+            q49Character === "o" || q49Character === "u") {
+            document.write("It is a vowel");
+        } else {
+            document.write("It is not a vowel");
+        }
+    </script>
+
+    <h3>Q50:</h3>
+    <script>
+        let q50IsAdmin = false;
+        let q50HasSubscription = true;
+        let q50AccountActive = true;
+        if (q50IsAdmin || (q50HasSubscription && q50AccountActive)) {
+            document.write("Access granted");
+        } else {
+            document.write("Access denied");
+        }
+    </script>
+
+    <h3>Q51:</h3>
+    <script>
+        let q51A = 10;
+        let q51B = 20;
+        let q51C = 30;
+        console.log(q51A < q51B && q51B < q51C);
+        console.log(q51A > q51B || q51B < q51C);
+        console.log(!(q51A > q51B));
+        console.log(q51A < q51B && q51B > q51C);
+
+        document.write((q51A < q51B && q51B < q51C) + "<br>");
+        document.write((q51A > q51B || q51B < q51C) + "<br>");
+        document.write((!(q51A > q51B)) + "<br>");
+        document.write(q51A < q51B && q51B > q51C);
+    </script>
+
+    <h3>Q55:</h3>
+    <script>
+        let q55Age = 17;
+        let q55HasPermission = true;
+        let q55HasID = false;
+        console.log(q55Age >= 18 && q55HasPermission);
+        console.log(q55Age >= 18 || q55HasPermission);
+        console.log(!q55HasID);
+        console.log((q55Age >= 18 || q55HasPermission) && q55HasID);
+
+        document.write((q55Age >= 18 && q55HasPermission) + "<br>");
+        document.write((q55Age >= 18 || q55HasPermission) + "<br>");
+        document.write((!q55HasID) + "<br>");
+        document.write((q55Age >= 18 || q55HasPermission) && q55HasID);
+    </script>
+
+    <h3>Q56:</h3>
+    <script>
+        let q56Number = 5;
+        document.write(q56Number > 0 ? "Positive" : "Not positive");
+    </script>
+
+    <h3>Q57:</h3>
+    <script>
+        let q57Number = 9;
+        document.write(q57Number % 2 === 0 ? "Even" : "Odd");
+    </script>
+
+    <h3>Q58:</h3>
+    <script>
+        let q58Age = 17;
+        if (q58Age >= 18) {
+            document.write("Eligible to vote");
+        } else {
+            document.write("Not eligible to vote");
+        }
+    </script>
+
+    <h3>Q59:</h3>
+    <script>
+        let q59Marks = 40;
+        document.write(q59Marks >= 40 ? "Passed" : "Failed");
+    </script>
+
+    <h3>Q60:</h3>
+    <script>
+        let q60Number = 25;
+        document.write(q60Number % 5 === 0 ? "Divisible by 5" : "Not divisible by 5");
+    </script>
+
+    <h3>Q61:</h3>
+    <script>
+        let q61Age = 18;
+        document.write(q61Age >= 18 ? "Eligible for driving licence" : "Not eligible");
+    </script>
+
+    <h3>Q62:</h3>
+    <script>
+        let q62Number = -8;
+        if (q62Number > 0) {
+            document.write("Positive");
+        } else if (q62Number < 0) {
+            document.write("Negative");
+        } else {
+            document.write("Zero");
+        }
+    </script>
+
+    <h3>Q63:</h3>
+    <script>
+        let q63Year = 2024;
+        if ((q63Year % 4 === 0 && q63Year % 100 !== 0) || q63Year % 400 === 0) {
+            document.write("Leap year");
+        } else {
+            document.write("Not a leap year");
+        }
+    </script>
+
+    <h3>Q64:</h3>
+    <script>
+        let q64Purchase = 750;
+        let q64Delivery = q64Purchase >= 1000 ? 0 : 50;
+        document.write("Delivery charge: ₹" + q64Delivery);
+    </script>
+
+    <h3>Q65:</h3>
+    <script>
+        let q65Attendance = 74;
+        document.write(q65Attendance >= 75 ? "Eligible for examination" : "Not eligible for examination");
+    </script>
+
+    <h3>Q66:</h3>
+    <script>
+        let q66Marks = 84;
+        let q66Grade;
+        if (q66Marks >= 90) q66Grade = "A+";
+        else if (q66Marks >= 80) q66Grade = "A";
+        else if (q66Marks >= 70) q66Grade = "B";
+        else if (q66Marks >= 60) q66Grade = "C";
+        else if (q66Marks >= 40) q66Grade = "D";
+        else q66Grade = "Fail";
+        document.write("Grade: " + q66Grade);
+    </script>
+
+    <h3>Q67:</h3>
+    <script>
+        let q67Age = 35;
+        if (q67Age <= 12) document.write("Child");
+        else if (q67Age <= 19) document.write("Teenager");
+        else if (q67Age <= 59) document.write("Adult");
+        else document.write("Senior Citizen");
+
+        let q67A = 25;
+        let q67B = 40;
+        let q67C = 30;
+        document.write("<br>Largest: ");
+        if (q67A >= q67B && q67A >= q67C) document.write(q67A);
+        else if (q67B >= q67A && q67B >= q67C) document.write(q67B);
+        else document.write(q67C);
+    </script>
+
+    <h3>Q68:</h3>
+    <script>
+        let q68Units = 250;
+        let q68Bill = 0;
+        if (q68Units <= 100) {
+            q68Bill = q68Units * 2;
+        } else if (q68Units <= 200) {
+            q68Bill = (100 * 2) + ((q68Units - 100) * 3);
+        } else if (q68Units <= 300) {
+            q68Bill = (100 * 2) + (100 * 3) + ((q68Units - 200) * 5);
+        } else {
+            q68Bill = (100 * 2) + (100 * 3) + (100 * 5) + ((q68Units - 300) * 7);
+        }
+        document.write("Electricity bill: ₹" + q68Bill);
+    </script>
+
+    <h3>Q69:</h3>
+    <script>
+        let q69Units = 350;
+        let q69Bill = 0;
+        if (q69Units <= 100) q69Bill = q69Units * 2;
+        else if (q69Units <= 200) q69Bill = 100 * 2 + (q69Units - 100) * 3;
+        else if (q69Units <= 300) q69Bill = 100 * 2 + 100 * 3 + (q69Units - 200) * 5;
+        else q69Bill = 100 * 2 + 100 * 3 + 100 * 5 + (q69Units - 300) * 7;
+        document.write("Total bill: ₹" + q69Bill);
+    </script>
+
+    <h3>Q70:</h3>
+    <script>
+        let q70BMI = 23;
+        if (q70BMI < 18.5) document.write("Underweight");
+        else if (q70BMI < 25) document.write("Normal");
+        else if (q70BMI < 30) document.write("Overweight");
+        else document.write("Obese");
+    </script>
+
+    <h3>Q71:</h3>
+    <script>
+        let q71Month = 8;
+        if (q71Month >= 3 && q71Month <= 5) document.write("Summer");
+        else if (q71Month >= 6 && q71Month <= 9) document.write("Monsoon");
+        else if (q71Month === 10 || q71Month === 11) document.write("Autumn");
+        else if (q71Month === 12 || q71Month === 1 || q71Month === 2) document.write("Winter");
+        else document.write("Invalid month");
+    </script>
+
+    <h3>Q72:</h3>
+    <script>
+        let q72Purchase = 6500;
+        let q72Discount = 0;
+        if (q72Purchase >= 10000) q72Discount = q72Purchase * 20 / 100;
+        else if (q72Purchase >= 5000) q72Discount = q72Purchase * 10 / 100;
+        else if (q72Purchase >= 1000) q72Discount = q72Purchase * 5 / 100;
+        document.write("Discount: ₹" + q72Discount + "<br>Final amount: ₹" + (q72Purchase - q72Discount));
+    </script>
+
+    <h3>Q73:</h3>
+    <script>
+        let q73Number = -6;
+        if (q73Number === 0) document.write("Zero");
+        else if (q73Number > 0 && q73Number % 2 === 0) document.write("Positive and even");
+        else if (q73Number > 0) document.write("Positive and odd");
+        else if (q73Number % 2 === 0) document.write("Negative and even");
+        else document.write("Negative and odd");
+    </script>
+
+    <h3>Q74:</h3>
+    <script>
+        let q74Salary = 50000;
+        let q74Experience = 8;
+        let q74BonusPercent = 0;
+        if (q74Experience >= 1 && q74Experience <= 3) q74BonusPercent = 5;
+        else if (q74Experience <= 6) q74BonusPercent = 10;
+        else if (q74Experience <= 10) q74BonusPercent = 15;
+        else if (q74Experience > 10) q74BonusPercent = 20;
+        let q74Bonus = q74Salary * q74BonusPercent / 100;
+        document.write("Bonus: ₹" + q74Bonus);
+    </script>
+
+    <h3>Q75:</h3>
+    <script>
+        let q75Math = 85;
+        let q75Science = 78;
+        let q75English = 92;
+        if (q75Math < 35 || q75Science < 35 || q75English < 35) {
+            document.write("Failed");
+        } else {
+            let q75Average = (q75Math + q75Science + q75English) / 3;
+            let q75Grade;
+            if (q75Average >= 90) q75Grade = "Distinction";
+            else if (q75Average >= 75) q75Grade = "First Class";
+            else if (q75Average >= 60) q75Grade = "Second Class";
+            else q75Grade = "Pass";
+            document.write("Pass - " + q75Grade);
+        }
+    </script>
+
+    <h3>Q76:</h3>
+    <script>
+        let q76Day = 3;
+        switch (q76Day) {
+            case 1: document.write("Sunday"); break;
+            case 2: document.write("Monday"); break;
+            case 3: document.write("Tuesday"); break;
+            case 4: document.write("Wednesday"); break;
+            case 5: document.write("Thursday"); break;
+            case 6: document.write("Friday"); break;
+            case 7: document.write("Saturday"); break;
+            default: document.write("Invalid day");
+        }
+    </script>
+
+    <h3>Q77:</h3>
+    <script>
+        let q77A = 15;
+        let q77B = 5;
+        let q77Operator = "*";
+        switch (q77Operator) {
+            case "+": document.write(q77A + q77B); break;
+            case "-": document.write(q77A - q77B); break;
+            case "*": document.write(q77A * q77B); break;
+            case "/": document.write(q77B !== 0 ? q77A / q77B : "Cannot divide by zero"); break;
+            default: document.write("Invalid operator");
+        }
+    </script>
+
+    <h3>Q78:</h3>
+    <script>
+        let q78Month = 11;
+        switch (q78Month) {
+            case 1: document.write("January"); break;
+            case 2: document.write("February"); break;
+            case 3: document.write("March"); break;
+            case 4: document.write("April"); break;
+            case 5: document.write("May"); break;
+            case 6: document.write("June"); break;
+            case 7: document.write("July"); break;
+            case 8: document.write("August"); break;
+            case 9: document.write("September"); break;
+            case 10: document.write("October"); break;
+            case 11: document.write("November"); break;
+            case 12: document.write("December"); break;
+            default: document.write("Invalid month");
+        }
+    </script>
+
+    <h3>Q79:</h3>
+    <script>
+        let q79Signal = "Green";
+        switch (q79Signal) {
+            case "Red": document.write("Stop"); break;
+            case "Yellow": document.write("Get Ready"); break;
+            case "Green": document.write("Go"); break;
+            default: document.write("Invalid signal");
+        }
+    </script>
+
+    <h3>Q80:</h3>
+    <script>
+        let q80Character = "a";
+        switch (q80Character) {
+            case "a":
+            case "e":
+            case "i":
+            case "o":
+            case "u":
+                document.write("Vowel");
+                break;
+            default:
+                document.write("Consonant");
+        }
+    </script>
+
+    <h3>Q81:</h3>
+    <script>
+        let q81Month = 2;
+        switch (q81Month) {
+            case 1:
+            case 3:
+            case 5:
+            case 7:
+            case 8:
+            case 10:
+            case 12:
+                document.write("31 days");
+                break;
+            case 4:
+            case 6:
+            case 9:
+            case 11:
+                document.write("30 days");
+                break;
+            case 2:
+                document.write("28 days");
+                break;
+            default:
+                document.write("Invalid month");
+        }
+    </script>
+
+    <h3>Q82:</h3>
+    <script>
+        let q82Option = 3;
+        switch (q82Option) {
+            case 1: document.write("Name: Shivarama"); break;
+            case 2: document.write("Age: 22"); break;
+            case 3: document.write("Favourite language: JavaScript"); break;
+            case 4: document.write("Exit"); break;
+            default: document.write("Invalid option");
+        }
+    </script>
+
+    <h3>Q83:</h3>
+    <script>
+        let q83Code = 4;
+        switch (q83Code) {
+            case 1: document.write("Bicycle"); break;
+            case 2: document.write("Bike"); break;
+            case 3: document.write("Car"); break;
+            case 4: document.write("Bus"); break;
+            case 5: document.write("Truck"); break;
+            default: document.write("Invalid code");
+        }
+    </script>
+
+    <h3>Q84:</h3>
+    <script>
+        let q84Shape = 2;
+        switch (q84Shape) {
+            case 1:
+                document.write("Circle area = " + (Math.PI * 5 * 5));
+                break;
+            case 2:
+                document.write("Rectangle area = " + (10 * 5));
+                break;
+            case 3:
+                document.write("Square area = " + (6 * 6));
+                break;
+            case 4:
+                document.write("Triangle area = " + (10 * 5 / 2));
+                break;
+            default:
+                document.write("Invalid shape");
+        }
+    </script>
+
+    <h3>Q85:</h3>
+    <script>
+        let q85Choice = 2;
+        let q85Quantity = 3;
+        let q85Price = 0;
+        switch (q85Choice) {
+            case 1: q85Price = 200; break;
+            case 2: q85Price = 100; break;
+            case 3: q85Price = 80; break;
+            case 4: q85Price = 150; break;
+            default: document.write("Invalid choice");
+        }
+        if (q85Price > 0) document.write("Total bill: ₹" + (q85Price * q85Quantity));
+    </script>
+
+    <h3>Q86:</h3>
+    <script>
+        let q86Number = 12;
+        document.write(q86Number % 2 === 0 ? "Even" : "Odd");
+    </script>
+
+    <h3>Q87:</h3>
+    <script>
+        let q87Age = 20;
+        document.write(q87Age >= 18 ? "Eligible to vote" : "Not eligible to vote");
+    </script>
+
+    <h3>Q88:</h3>
+    <script>
+        let q88A = 25;
+        let q88B = 19;
+        document.write(q88A > q88B ? q88A : q88B);
+    </script>
+
+    <h3>Q89:</h3>
+    <script>
+        let q89Marks = 39;
+        document.write(q89Marks >= 40 ? "Passed" : "Failed");
+    </script>
+
+    <h3>Q90:</h3>
+    <script>
+        let q90Number = 0;
+        document.write(q90Number > 0 ? "Positive" : (q90Number < 0 ? "Negative" : "Zero"));
+    </script>
+
+    <h3>Q91:</h3>
+    <script>
+        let q91CorrectPIN = 1234;
+        let q91EnteredPIN = 1234;
+        let q91Balance = 10000;
+        let q91Amount = 1500;
+        if (q91EnteredPIN !== q91CorrectPIN) document.write("Incorrect PIN");
+        else if (q91Amount > q91Balance) document.write("Insufficient balance");
+        else if (q91Amount % 100 !== 0) document.write("Amount must be a multiple of 100");
+        else document.write("Withdrawal successful. Remaining balance: ₹" + (q91Balance - q91Amount));
+    </script>
+
+    <h3>Q92:</h3>
+    <script>
+        let q92Amount = 8000;
+        let q92Premium = true;
+        let q92Discount = 0;
+        if (q92Amount >= 10000) q92Discount = 20;
+        else if (q92Amount >= 5000) q92Discount = 10;
+        else if (q92Amount >= 2000) q92Discount = 5;
+        if (q92Premium) q92Discount += 5;
+        let q92FinalAmount = q92Amount - (q92Amount * q92Discount / 100);
+        document.write("Discount: " + q92Discount + "%<br>Final amount: ₹" + q92FinalAmount);
+    </script>
+
+    <h3>Q93:</h3>
+    <script>
+        let q93Percentage = 88;
+        let q93Income = 250000;
+        let q93NoDisciplineIssues = true;
+        if (q93Percentage >= 85 && q93Income < 300000 && q93NoDisciplineIssues) {
+            document.write("Eligible for scholarship");
+        } else {
+            document.write("Not eligible for scholarship");
+        }
+    </script>
+
+    <h3>Q94:</h3>
+    <script>
+        let q94Username = "admin";
+        let q94Password = "12345";
+        if (q94Username !== "admin") document.write("Invalid Username");
+        else if (q94Password !== "12345") document.write("Invalid Password");
+        else document.write("Login Successful");
+    </script>
+
+    <h3>Q95:</h3>
+    <script>
+        let q95TeamA = 180;
+        let q95TeamB = 165;
+        if (q95TeamA > q95TeamB) document.write("Team A Wins");
+        else if (q95TeamB > q95TeamA) document.write("Team B Wins");
+        else document.write("Match Tied");
+        if (q95TeamA < 50 || q95TeamB < 50) document.write("<br>Low Scoring Match");
+    </script>
+
+    <h3>Q96:</h3>
+    <script>
+        let q96Score = 82;
+        let q96Attendance = 88;
+        let q96Experience = 7;
+        if (q96Score >= 90 && q96Attendance >= 95) document.write("Excellent");
+        else if (q96Score >= 75 && q96Attendance >= 85) document.write("Good");
+        else if (q96Score >= 50 && q96Attendance >= 75) document.write("Average");
+        else document.write("Needs Improvement");
+        if (q96Experience > 5) document.write("<br>Eligible for Experience Bonus");
+    </script>
+
+    <h3>Q97:</h3>
+    <script>
+        let q97Units = 350;
+        let q97SeniorCitizen = true;
+        let q97Bill = 0;
+        if (q97Units <= 100) q97Bill = q97Units * 2;
+        else if (q97Units <= 200) q97Bill = 100 * 2 + (q97Units - 100) * 3;
+        else if (q97Units <= 300) q97Bill = 100 * 2 + 100 * 3 + (q97Units - 200) * 5;
+        else q97Bill = 100 * 2 + 100 * 3 + 100 * 5 + (q97Units - 300) * 7;
+        if (q97Bill > 2000) q97Bill += q97Bill * 5 / 100;
+        if (q97SeniorCitizen) q97Bill -= q97Bill * 10 / 100;
+        document.write("Final bill: ₹" + q97Bill);
+    </script>
+
+    <h3>Q98:</h3>
+    <script>
+        let q98Age = 20;
+        let q98PassedTest = true;
+        let q98HasID = true;
+        if (q98Age < 18) document.write("Not Eligible - Underage");
+        else if (!q98PassedTest) document.write("Driving Test Not Cleared");
+        else if (!q98HasID) document.write("Identity Proof Required");
+        else document.write("Eligible for Licence");
+    </script>
+
+    <h3>Q99:</h3>
+    <script>
+        let q99Age = 65;
+        let q99Tickets = 6;
+        let q99ShowTime = "Evening";
+        let q99Price = 200;
+        let q99Discount = 0;
+        if (q99Age < 12) q99Discount = 50;
+        else if (q99Age >= 60) q99Discount = 30;
+        let q99Amount = q99Tickets * q99Price;
+        q99Amount -= q99Amount * q99Discount / 100;
+        if (q99Tickets >= 5) q99Amount -= q99Amount * 10 / 100;
+        document.write("Show time: " + q99ShowTime + "<br>Total amount: ₹" + q99Amount);
+    </script>
+
+    <h3>Q100:</h3>
+    <script>
+        let q100Name = "Arun";
+        let q100Math = 92;
+        let q100Science = 88;
+        let q100English = 76;
+        let q100Attendance = 82;
+        if (q100Math < 35 || q100Science < 35 || q100English < 35) {
+            document.write("Failed");
+        } else if (q100Attendance < 75) {
+            document.write("Not Eligible for Examination");
+        } else {
+            let q100Total = q100Math + q100Science + q100English;
+            let q100Average = q100Total / 3;
+            let q100Grade;
+            if (q100Average >= 90) q100Grade = "A+";
+            else if (q100Average >= 80) q100Grade = "A";
+            else if (q100Average >= 70) q100Grade = "B";
+            else if (q100Average >= 60) q100Grade = "C";
+            else q100Grade = "D";
+            document.write("Student: " + q100Name + "<br>");
+            document.write("Total marks: " + q100Total + "<br>");
+            document.write("Average: " + q100Average + "<br>");
+            document.write("Grade: " + q100Grade + "<br>");
+            document.write("Result: Passed");
+        }
+    </script>
+</body>
+</html>
