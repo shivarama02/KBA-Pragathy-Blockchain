@@ -23,4 +23,4 @@ admin.post('/addcourse', (req,res) => {
 })
 
 
-export default admin
+export {admin,course}
